@@ -1,0 +1,142 @@
+.collection{
+    width:90%;
+    max-width:1200px;
+    margin:120px auto;
+    text-align:center;
+}
+
+.collection-title{
+    font-size:60px;
+    color:#d6d6d6;
+    font-family:'Fraunces',serif;
+    margin-bottom:60px;
+}
+
+.cards{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    padding:20px;
+}
+
+.card img{
+    width:170px;
+}
+
+.card h3{
+    margin:20px 0;
+}
+
+.card p{
+    line-height:26px;
+}
+
+/* WHY CHOOSE */
+
+.choose{
+    width:90%;
+    max-width:1200px;
+    margin:120px auto;
+    background:#2C343E;
+    color:white;
+    border-radius:10px;
+    padding:70px;
+    text-align:center;
+}
+
+.choose h2{
+    font-size:42px;
+    font-family:'Fraunces',serif;
+}
+
+.choose>p{
+    width:600px;
+    max-width:100%;
+    margin:25px auto 60px;
+}
+
+.choose-cards{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.choose-card{
+    width:320px;
+    background:#0E8784;
+    padding:40px 30px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.choose-card img{
+    width:60px;
+}
+
+.choose-card h3{
+    margin:25px 0;
+}
+
+/* HOW IT WORKS */
+
+.works{
+    width:90%;
+    max-width:1200px;
+    margin:120px auto;
+}
+
+.steps{
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.step{
+    flex:1;
+    min-width:260px;
+}
+
+.step span{
+    font-size:60px;
+    color:#FDD6BA;
+    font-weight:bold;
+}
+
+.step h3{
+    margin:20px 0;
+    font-size:30px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#2C343E;
+    margin-top:120px;
+}
+
+.footer-box{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:35px 0;
+}
+
+footer nav{
+    display:flex;
+    gap:25px;
+}
+
+footer nav a{
+    color:white;
+    text-decoration:none;
+}
+
+footer nav a:hover{
+    color:#FDD6BA;
+}
